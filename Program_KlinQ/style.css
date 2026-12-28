@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font:
+        15px system-ui,
+        sans-serif;
+    background: #f2f7f7;
+    color: #123;
+}
+header {
+    background: #0f766e;
+    color: #fff;
+    padding: 12px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+nav {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 6px;
+}
+nav .on {
+    border-bottom: 2px solid;
+}
+main {
+    max-width: 860px;
+    margin: auto;
+    padding: 16px;
+}
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: end;
+    margin: 6px 0;
+}
+label {
+    display: grid;
+    gap: 3px;
+}
+input,
+select {
+    padding: 8px;
+    border: 1px solid #bcc;
+    border-radius: 6px;
+    max-width: 100%;
+}
+button,
+.chip {
+    background: #0f766e;
+    color: #fff;
+    border: 0;
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;
+    display: inline-block;
+    text-decoration: none;
+    margin: 2px;
+}
+.scroll {
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+td,
+th {
+    padding: 8px;
+    border-bottom: 1px solid #dde;
+    text-align: left;
+}
+section {
+    background: #fff;
+    padding: 16px;
+    border-radius: 10px;
+    margin: 8px 0;
+}
+.no {
+    font-size: 44px;
+    font-weight: 700;
+    color: #0f766e;
+}
+.msg {
+    background: #fef3c7;
+    padding: 10px;
+    border-radius: 6px;
+}
+.cek {
+    display: flex;
+}
